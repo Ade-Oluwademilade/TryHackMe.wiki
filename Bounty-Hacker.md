@@ -47,4 +47,6 @@ Run the command and you get a root shell
 
 ![root](https://user-images.githubusercontent.com/105601553/198832508-d49afc15-f205-4595-988e-663babf8baa2.png)
 
+Find the root flag in the root folder.
+
 THANK YOU!!
