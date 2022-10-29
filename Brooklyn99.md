@@ -15,19 +15,19 @@ Opened the file and luckily for us, we have the name of 3 users(Amy, Jake, Holt)
 ![ftp_file](https://user-images.githubusercontent.com/105601553/198828657-77ab1880-894f-4b62-add2-3e8b1cda3284.png)
 
 You can attempt brute forcing the passwords for the users using Hydra. I decided to enumerate further.
-Checked the web app running on port 80, but it was just an image with boring messages beneath
+Checked the web app running on port 80, but it was just an image with boring messages beneath.
 
 ![port80](https://user-images.githubusercontent.com/105601553/198828793-e44168c6-4b08-4205-be74-6caf12e400ae.png)
 
-Checked the page source, it was also boring. Saw a comment at the bottom
+Checked the page source, it was also boring. Saw a quite interesting comment at the bottom.
 
 ![pg_source](https://user-images.githubusercontent.com/105601553/198828949-05711890-f0e3-4116-8911-abd968036844.png)
 
-Looked up what steganography was on google
+Looked up what steganography was on google.
 
 ![steganography](https://user-images.githubusercontent.com/105601553/198828980-31db5aca-dfa4-4620-9976-ee9c2b22c7c8.png)
 
-Now, I'm guessing there's also some sort of information hidden beneath the image on the web.
+Now, I'm guessing there's some sort of information hidden beneath the image on the web.
 Downloaded the image to my computer and attempted to find the hidden information using steghide, but it was asking for a 'passphrase'.
 Used stegcracker to brute force the passphrase for the picture.
 
